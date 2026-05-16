@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bubu - Personal Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&amp;family=Source+Sans+3:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-error": "#ffffff",
+                      "secondary-fixed": "#eee0d3",
+                      "background": "#eefdf0",
+                      "surface-container-high": "#ddecdf",
+                      "secondary": "#665d52",
+                      "primary": "#55624f",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-container": "#ebddd0",
+                      "on-surface-variant": "#444841",
+                      "inverse-on-surface": "#e6f5e7",
+                      "on-secondary-fixed": "#211a12",
+                      "surface-tint": "#55624f",
+                      "on-secondary-container": "#6b6157",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#4e453c",
+                      "on-primary-fixed-variant": "#3e4a38",
+                      "on-tertiary-fixed-variant": "#6f3726",
+                      "error": "#ba1a1a",
+                      "primary-fixed-dim": "#bccbb3",
+                      "on-error-container": "#93000a",
+                      "tertiary": "#8b4e3b",
+                      "on-tertiary-fixed": "#380d02",
+                      "on-tertiary-container": "#512011",
+                      "outline-variant": "#c5c8bf",
+                      "surface-container-highest": "#d7e6d9",
+                      "on-primary-fixed": "#131e0f",
+                      "surface-bright": "#eefdf0",
+                      "on-surface": "#121e16",
+                      "surface-container-low": "#e8f8ea",
+                      "primary-fixed": "#d8e7ce",
+                      "surface-dim": "#cfded1",
+                      "outline": "#757870",
+                      "primary-container": "#8c9a84",
+                      "tertiary-fixed": "#ffdbd1",
+                      "surface-variant": "#d7e6d9",
+                      "tertiary-container": "#cc846e",
+                      "on-background": "#121e16",
+                      "surface": "#eefdf0",
+                      "secondary-fixed-dim": "#d1c4b8",
+                      "on-secondary": "#ffffff",
+                      "on-primary": "#ffffff",
+                      "error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#ffb59f",
+                      "inverse-surface": "#26332b",
+                      "surface-container": "#e3f2e4",
+                      "on-primary-container": "#263221",
+                      "inverse-primary": "#bccbb3"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "80px",
+                      "unit": "4px",
+                      "gutter": "32px",
+                      "margin-mobile": "24px",
+                      "stagger-offset": "48px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "label-md": [
+                              "Source Sans 3"
+                      ],
+                      "body-lg": [
+                              "Source Sans 3"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "display-md": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "Source Sans 3"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-lg": [
+                              "20px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "96px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-md": [
+                              "72px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .noise-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+      </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen relative overflow-x-hidden selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<div class="noise-overlay"></div>
+<!-- TopNavBar -->
+<nav class="hidden md:flex fixed top-8 right-margin-desktop z-50 flex items-center gap-gutter bg-surface/80 backdrop-blur-md fixed top-4 right-8 rounded-full px-6 py-3 bg-surface-container-low/50 shadow-[0px_30px_50px_rgba(45,58,49,0.08)] transition-all duration-700 ease-in-out hover:scale-105">
+<div class="font-display-md text-display-md text-primary mr-8" style="font-size: 24px;">Bubu</div>
+<ul class="flex items-center gap-8 font-body-md text-label-md uppercase tracking-widest">
+<li><a class="text-tertiary font-bold border-b border-tertiary pb-1" href="#">Home</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out" href="#">About</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out" href="#">Portfolio</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out" href="#">Contact</a></li>
+</ul>
+</nav>
+<!-- Mobile Nav Anchor -->
+<nav class="md:hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex items-center gap-6 bg-surface/90 backdrop-blur-md rounded-full px-6 py-3 shadow-[0px_30px_50px_rgba(45,58,49,0.08)] border border-outline-variant/20">
+<a class="text-tertiary flex flex-col items-center" href="#"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">home</span><span class="text-[10px] uppercase tracking-widest mt-1 font-bold">Home</span></a>
+<a class="text-on-surface-variant flex flex-col items-center opacity-70" href="#"><span class="material-symbols-outlined text-[20px]">person</span><span class="text-[10px] uppercase tracking-widest mt-1">About</span></a>
+<a class="text-on-surface-variant flex flex-col items-center opacity-70" href="#"><span class="material-symbols-outlined text-[20px]">grid_view</span><span class="text-[10px] uppercase tracking-widest mt-1">Work</span></a>
+</nav>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop pt-32 pb-48 flex flex-col lg:flex-row items-center gap-16 lg:gap-24 min-h-[921px]">
+<!-- Text Column -->
+<div class="flex-1 flex flex-col justify-center items-start z-10 w-full">
+<h1 class="font-display-lg text-display-lg text-primary mb-8 max-w-2xl">
+                Welcome to Bubu's <span class="italic text-tertiary font-light">personal</span> homepage
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg mb-12">
+                Designing calm interfaces, one leaf at a time. A space for curated thoughts and creative explorations.
+            </p>
+<!-- Quick Contact Module -->
+<div class="flex flex-wrap items-center gap-6 bg-surface-container/30 backdrop-blur-sm p-4 rounded-full border border-surface-container-highest shadow-[0px_10px_30px_rgba(45,58,49,0.03)]">
+<a class="flex items-center gap-2 group px-3 py-1" href="mailto:hello@example.com">
+<span class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors duration-500" style="font-size: 18px;">mail</span>
+<span class="font-body-md text-label-md text-on-surface-variant group-hover:text-primary transition-colors duration-500">hello@example.com</span>
+</a>
+<div class="w-px h-4 bg-outline-variant/50"></div>
+<a class="flex items-center gap-2 group px-3 py-1" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors duration-500" style="font-size: 18px;">code</span>
+<span class="font-body-md text-label-md text-on-surface-variant group-hover:text-primary transition-colors duration-500">github.com/bubu</span>
+</a>
+<div class="w-px h-4 bg-outline-variant/50 hidden sm:block"></div>
+<a class="flex items-center gap-2 group px-3 py-1 hidden sm:flex" href="#">
+<span class="material-symbols-outlined text-outline group-hover:text-tertiary transition-colors duration-500" style="font-size: 18px;">forum</span>
+<span class="font-body-md text-label-md text-on-surface-variant group-hover:text-primary transition-colors duration-500">bubu_placeholder</span>
+</a>
+</div>
+</div>
+<!-- Arch Image Column -->
+<div class="flex-1 w-full flex justify-center lg:justify-end relative">
+<div class="w-full max-w-[400px] aspect-[3/4] rounded-t-full rounded-b-3xl overflow-hidden relative shadow-[0px_40px_80px_rgba(45,58,49,0.12)] border border-surface-container-highest/50 group">
+<img alt="Abstract botanical scene" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105" data-alt="A tranquil, minimalist abstract botanical scene. Soft, muted warm light filters over smooth terracotta and soft clay geometric shapes. The composition is highly editorial, spacious, and grounded, evoking a sense of tactile serenity. There are no people present, only gentle organic forms bathed in warm, diffused light against a very light beige background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVdjovIhLSSazlkiB4jF67ioGV1zhbFi_CXYvOR5DGU1s-KQA6VqMuKZ1VqVvHfqyWeVb4ZOlRQ_45w_bHL5VGlPHZeSl1Ayzx32JPZeWMe0-wGJDVkE3VqxcwpcEaOlFKJbbFD44-EXiHPFgq3b54xOC-EQdW6dsOIW_vVTtJD5J-c12cQwT5UDcCk2xiukq5bi9qO6tzT7RVRODQuE7eXVpaOs82rSBApSimWlNgIAHSKNn2pkf1ueF8eUf9SCDB_aMIzIfKOQcM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/40 to-transparent mix-blend-overlay"></div>
+</div>
+<!-- Decorative minimal element -->
+<div class="absolute -bottom-12 -right-8 w-32 h-32 rounded-full border border-primary/20 -z-10"></div>
+<div class="absolute top-1/4 -left-12 w-16 h-16 rounded-full bg-secondary-container/30 backdrop-blur-md -z-10"></div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stagger-offset border-t border-outline-variant bg-background w-full max-w-7xl mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-display-md text-headline-lg text-primary mr-auto md:mr-0 text-[24px]">Bubu</div>
+<p class="font-body-md text-body-md text-secondary order-3 md:order-2">© 2024 Bubu. Crafted with intention.</p>
+<ul class="flex items-center gap-8 order-2 md:order-3 font-body-md text-body-md">
+<li><a class="text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Journal</a></li>
+<li><a class="text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Archive</a></li>
+<li><a class="text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Privacy</a></li>
+</ul>
+</footer>
+</body></html>

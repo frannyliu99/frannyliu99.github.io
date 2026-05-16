@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Bubu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Source+Sans+3:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#eee0d3",
+                        "background": "#eefdf0",
+                        "surface-container-high": "#ddecdf",
+                        "secondary": "#665d52",
+                        "primary": "#55624f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ebddd0",
+                        "on-surface-variant": "#444841",
+                        "inverse-on-surface": "#e6f5e7",
+                        "on-secondary-fixed": "#211a12",
+                        "surface-tint": "#55624f",
+                        "on-secondary-container": "#6b6157",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#4e453c",
+                        "on-primary-fixed-variant": "#3e4a38",
+                        "on-tertiary-fixed-variant": "#6f3726",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#bccbb3",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#8b4e3b",
+                        "on-tertiary-fixed": "#380d02",
+                        "on-tertiary-container": "#512011",
+                        "outline-variant": "#c5c8bf",
+                        "surface-container-highest": "#d7e6d9",
+                        "on-primary-fixed": "#131e0f",
+                        "surface-bright": "#eefdf0",
+                        "on-surface": "#121e16",
+                        "surface-container-low": "#e8f8ea",
+                        "primary-fixed": "#d8e7ce",
+                        "surface-dim": "#cfded1",
+                        "outline": "#757870",
+                        "primary-container": "#8c9a84",
+                        "tertiary-fixed": "#ffdbd1",
+                        "surface-variant": "#d7e6d9",
+                        "tertiary-container": "#cc846e",
+                        "on-background": "#121e16",
+                        "surface": "#eefdf0",
+                        "secondary-fixed-dim": "#d1c4b8",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb59f",
+                        "inverse-surface": "#26332b",
+                        "surface-container": "#e3f2e4",
+                        "on-primary-container": "#263221",
+                        "inverse-primary": "#bccbb3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "unit": "4px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px",
+                        "stagger-offset": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Source Sans 3"],
+                        "body-lg": ["Source Sans 3"],
+                        "display-lg": ["Playfair Display"],
+                        "display-md": ["Playfair Display"],
+                        "body-md": ["Source Sans 3"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["96px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-md": ["72px", { "lineHeight": "1.1", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Lightweight CSS grain approximation since data URIs are forbidden */
+        .tactile-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 9999;
+            background-image: repeating-radial-gradient(circle at 10% 10%, rgba(0,0,0,0.01) 0, rgba(0,0,0,0.01) 1px, transparent 1px, transparent 2px);
+            background-size: 4px 4px;
+            opacity: 0.5;
+        }
+        
+        .ambient-shadow {
+            box-shadow: 0px 30px 50px rgba(45, 58, 49, 0.05);
+        }
+
+        .icon-thin {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col overflow-x-hidden relative">
+<div class="tactile-overlay"></div>
+<!-- Navigation Shell -->
+<header class="w-full relative z-50">
+<!-- Brand Logo (Placed top-left as typical, while nav is top-right per instructions) -->
+<div class="fixed top-8 left-margin-desktop z-50">
+<span class="font-display-md text-display-md text-primary dark:text-inverse-primary tracking-tight">Bubu</span>
+</div>
+<!-- TopNavBar JSON Applied -->
+<nav class="fixed top-8 right-margin-desktop z-50 flex items-center gap-gutter bg-surface/80 dark:bg-surface/80 backdrop-blur-md font-body-md text-label-md uppercase tracking-widest fixed top-4 right-8 rounded-full px-6 py-3 bg-surface-container-low/50 dark:bg-surface-container-high/50 backdrop-blur-xl shadow-[0px_30px_50px_rgba(45,58,49,0.08)]">
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-tertiary transition-all duration-500 ease-in-out hover:scale-105" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-tertiary transition-all duration-500 ease-in-out hover:scale-105" href="#">About</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant hover:text-tertiary transition-all duration-500 ease-in-out hover:scale-105" href="#">Portfolio</a>
+<a class="text-tertiary dark:text-tertiary-fixed font-bold border-b border-tertiary transition-all duration-500 ease-in-out hover:scale-105" href="#">Contact</a>
+</nav>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-48 pb-32 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto w-full relative z-10">
+<div class="mb-24 md:mb-32 max-w-3xl">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Say Hello.</h1>
+<p class="font-body-lg text-body-lg text-secondary">
+                Whether you have a project in mind, a question about my artisanal process, or simply want to connect, I'd love to hear from you. Let's create something tactile and meaningful.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter md:gap-24">
+<!-- Contact Form Area (Underlined style) -->
+<div class="md:col-span-7 space-y-12">
+<form class="space-y-10">
+<div class="relative">
+<input class="block w-full border-0 border-b border-outline-variant bg-transparent py-4 font-body-lg text-body-lg text-on-surface placeholder-transparent focus:border-primary focus:ring-0 peer transition-colors duration-500" id="name" placeholder=" " type="text"/>
+<label class="absolute left-0 top-4 -translate-y-6 font-label-md text-label-md text-secondary transition-all peer-placeholder-shown:translate-y-0 peer-placeholder-shown:font-body-lg peer-placeholder-shown:text-body-lg peer-focus:-translate-y-6 peer-focus:font-label-md peer-focus:text-label-md peer-focus:text-primary uppercase tracking-widest" for="name">Your Name</label>
+</div>
+<div class="relative">
+<input class="block w-full border-0 border-b border-outline-variant bg-transparent py-4 font-body-lg text-body-lg text-on-surface placeholder-transparent focus:border-primary focus:ring-0 peer transition-colors duration-500" id="email" placeholder=" " type="email"/>
+<label class="absolute left-0 top-4 -translate-y-6 font-label-md text-label-md text-secondary transition-all peer-placeholder-shown:translate-y-0 peer-placeholder-shown:font-body-lg peer-placeholder-shown:text-body-lg peer-focus:-translate-y-6 peer-focus:font-label-md peer-focus:text-label-md peer-focus:text-primary uppercase tracking-widest" for="email">Email Address</label>
+</div>
+<div class="relative">
+<textarea class="block w-full border-0 border-b border-outline-variant bg-transparent py-4 font-body-lg text-body-lg text-on-surface placeholder-transparent focus:border-primary focus:ring-0 peer transition-colors duration-500 resize-none" id="message" placeholder=" " rows="4"></textarea>
+<label class="absolute left-0 top-4 -translate-y-6 font-label-md text-label-md text-secondary transition-all peer-placeholder-shown:translate-y-0 peer-placeholder-shown:font-body-lg peer-placeholder-shown:text-body-lg peer-focus:-translate-y-6 peer-focus:font-label-md peer-focus:text-label-md peer-focus:text-primary uppercase tracking-widest" for="message">Your Message</label>
+</div>
+<div class="pt-4">
+<button class="bg-tertiary text-on-tertiary rounded-full px-10 py-4 font-label-md text-label-md uppercase tracking-widest hover:bg-tertiary-container hover:text-on-tertiary-container transition-all duration-500 ease-in-out" type="button">
+                            Send Message
+                        </button>
+</div>
+</form>
+</div>
+<!-- Contact Methods & Visuals -->
+<div class="md:col-span-5 relative mt-16 md:mt-0">
+<!-- Soft background circular accent -->
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-surface-container rounded-full mix-blend-multiply blur-3xl opacity-50 z-0 pointer-events-none"></div>
+<div class="flex flex-col gap-6 relative z-10 mt-stagger-offset">
+<!-- WeChat -->
+<a class="group bg-surface-container-lowest rounded-3xl p-6 flex items-center gap-6 ambient-shadow hover:-translate-y-1 transition-all duration-500" href="#">
+<div class="w-16 h-16 rounded-full bg-surface flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined icon-thin text-3xl">chat_bubble</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">WeChat</p>
+<p class="font-body-lg text-body-lg text-on-surface">bubu_placeholder</p>
+</div>
+</a>
+<!-- Email -->
+<a class="group bg-surface-container-lowest rounded-3xl p-6 flex items-center gap-6 ambient-shadow hover:-translate-y-1 transition-all duration-500 md:ml-8" href="mailto:hello@example.com">
+<div class="w-16 h-16 rounded-full bg-surface flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined icon-thin text-3xl">mail</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">Email</p>
+<p class="font-body-lg text-body-lg text-on-surface">hello@example.com</p>
+</div>
+</a>
+<!-- GitHub -->
+<a class="group bg-surface-container-lowest rounded-3xl p-6 flex items-center gap-6 ambient-shadow hover:-translate-y-1 transition-all duration-500" href="https://github.com/bubu" target="_blank">
+<div class="w-16 h-16 rounded-full bg-surface flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary-container transition-colors duration-500">
+<span class="material-symbols-outlined icon-thin text-3xl">code</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-secondary uppercase tracking-widest mb-1">GitHub</p>
+<p class="font-body-lg text-body-lg text-on-surface">github.com/bubu</p>
+</div>
+</a>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer JSON Applied -->
+<footer class="w-full py-stagger-offset border-t border-outline-variant dark:border-outline bg-background dark:bg-background mt-auto">
+<div class="w-full max-w-7xl mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-display-md text-headline-lg text-primary dark:text-inverse-primary">
+                Bubu
+            </div>
+<div class="flex items-center gap-8">
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Journal</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Archive</a>
+<a class="font-body-md text-body-md text-secondary dark:text-secondary-fixed-dim hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100" href="#">Privacy</a>
+</div>
+<div class="font-body-md text-body-md text-secondary dark:text-secondary-fixed">
+                © 2024 Bubu. Crafted with intention.
+            </div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Bubu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&amp;family=Source+Sans+3:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#eee0d3",
+                        "background": "#eefdf0",
+                        "surface-container-high": "#ddecdf",
+                        "secondary": "#665d52",
+                        "primary": "#55624f",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#ebddd0",
+                        "on-surface-variant": "#444841",
+                        "inverse-on-surface": "#e6f5e7",
+                        "on-secondary-fixed": "#211a12",
+                        "surface-tint": "#55624f",
+                        "on-secondary-container": "#6b6157",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#4e453c",
+                        "on-primary-fixed-variant": "#3e4a38",
+                        "on-tertiary-fixed-variant": "#6f3726",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#bccbb3",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#8b4e3b",
+                        "on-tertiary-fixed": "#380d02",
+                        "on-tertiary-container": "#512011",
+                        "outline-variant": "#c5c8bf",
+                        "surface-container-highest": "#d7e6d9",
+                        "on-primary-fixed": "#131e0f",
+                        "surface-bright": "#eefdf0",
+                        "on-surface": "#121e16",
+                        "surface-container-low": "#e8f8ea",
+                        "primary-fixed": "#d8e7ce",
+                        "surface-dim": "#cfded1",
+                        "outline": "#757870",
+                        "primary-container": "#8c9a84",
+                        "tertiary-fixed": "#ffdbd1",
+                        "surface-variant": "#d7e6d9",
+                        "tertiary-container": "#cc846e",
+                        "on-background": "#121e16",
+                        "surface": "#eefdf0",
+                        "secondary-fixed-dim": "#d1c4b8",
+                        "on-secondary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb59f",
+                        "inverse-surface": "#26332b",
+                        "surface-container": "#e3f2e4",
+                        "on-primary-container": "#263221",
+                        "inverse-primary": "#bccbb3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "unit": "4px",
+                        "gutter": "32px",
+                        "margin-mobile": "24px",
+                        "stagger-offset": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "label-md": ["Source Sans 3"],
+                        "body-lg": ["Source Sans 3"],
+                        "display-lg": ["Playfair Display"],
+                        "display-md": ["Playfair Display"],
+                        "body-md": ["Source Sans 3"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-md": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["96px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "display-md": ["72px", { "lineHeight": "1.1", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0.03;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen relative font-body-md">
+<div class="grain-overlay"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-8 right-margin-desktop z-50 flex items-center gap-gutter hidden md:flex">
+<div class="bg-surface/80 backdrop-blur-md rounded-full px-6 py-3 bg-surface-container-low/50 backdrop-blur-xl shadow-[0px_30px_50px_rgba(45,58,49,0.08)]">
+<ul class="flex items-center gap-6">
+<li><a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out transition-all duration-700 ease-in-out hover:scale-105" href="#">Home</a></li>
+<li><a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out transition-all duration-700 ease-in-out hover:scale-105" href="#">About</a></li>
+<li><a class="font-body-md text-label-md uppercase tracking-widest text-tertiary font-bold border-b border-tertiary transition-all duration-700 ease-in-out hover:scale-105" href="#">Portfolio</a></li>
+<li><a class="font-body-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-500 hover:text-tertiary transition-all duration-500 ease-in-out transition-all duration-700 ease-in-out hover:scale-105" href="#">Contact</a></li>
+</ul>
+</div>
+</nav>
+<!-- Header Section -->
+<header class="pt-32 pb-16 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<h1 class="font-display-lg text-display-lg text-primary mb-6">Selected Works</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl">A curated collection of digital experiences, blending intuitive design with organic forms to create deeply human interfaces.</p>
+</header>
+<!-- Portfolio Grid -->
+<main class="pb-32 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter md:gap-y-32">
+<!-- Project 1 -->
+<article class="group relative flex flex-col gap-6">
+<div class="w-full aspect-[4/5] rounded-t-full rounded-b-3xl overflow-hidden bg-surface-container shadow-[0px_30px_50px_rgba(45,58,49,0.05)] transition-transform duration-700 ease-in-out group-hover:scale-[1.02]">
+<img alt="Abstract organic shapes" class="w-full h-full object-cover object-center opacity-90 transition-opacity duration-700 group-hover:opacity-100" data-alt="An abstract composition of organic, fluid shapes resembling botanical forms or liquid droplets. The color palette features soft, muted tones of terracotta, sage green, and alabaster white, reflecting a minimalist-tactile aesthetic. The lighting is soft and diffused, creating subtle shadows that enhance the depth and physical presence of the shapes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDOC-gkqqHTINUmOdKRICdPinSYtBpgUcayllvbuDGvOtGATZOXn8A2u_Z1-czof9lXDy7vvfTl9U_vEOAUdsLpUokkn7kvQaG_-V7KjEAevasg3B_zxIFLW7lLFczoeLxvpdY2nmZ68GoCefzlxEbVbjeAVBRMvObsGjTrhsPQPdMyB8GftAIklCrNGUKQo6yr3HirzUzaEvdsIyEDhi4gVsgARwA_TxJFdxQigYGO1o-1WI0erfoEiFhOtL37LcfN97YPArTj3hw"/>
+</div>
+<div class="flex flex-col gap-4 pl-4 md:pl-8 border-l border-outline-variant">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Aura Branding</h2>
+<p class="font-body-md text-body-md text-secondary">Comprehensive visual identity and digital presence for a holistic wellness retreat.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Branding</span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Web Design</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md uppercase tracking-widest text-tertiary hover:text-tertiary-container transition-colors duration-500 w-fit" href="#">
+                        View details <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project 2 (Staggered) -->
+<article class="group relative flex flex-col gap-6 md:translate-y-stagger-offset">
+<div class="w-full aspect-[4/5] rounded-t-full rounded-b-3xl overflow-hidden bg-surface-container shadow-[0px_30px_50px_rgba(45,58,49,0.05)] transition-transform duration-700 ease-in-out group-hover:scale-[1.02]">
+<img alt="Abstract gradient mesh" class="w-full h-full object-cover object-center opacity-90 transition-opacity duration-700 group-hover:opacity-100" data-alt="A soft, fluid gradient mesh blending warm terracotta, earthy green, and soft beige hues. The visual texture mimics fine art paper with a gentle grain, aligning with a high-end editorial and minimalist-tactile style. The abstract composition evokes a sense of calm, slow movement, and organic warmth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOTy4NY9Le3v2SKmQ5-x96LChFINVgq-B-2hoj3EJjraneUF7htN088CbJBftJjcU7mbAfkKZbs8D_YnLL5MgVrG8swl1q9CvmgvVNNSDttBIWM6mXcuc_NWvf2F_l7DxtTqpBKlV3LH-ryQHmk1VL7n6mbthLW9GnsDMhGUfGGGVMk58eLw3regRam1UJukBRjZZwXDdlRIAxs3iSCAxyco_iHMjncshWHSJWSvxalJneS9SU1S6FcOfJQLodV-y1rRGrUeVW0vKu"/>
+</div>
+<div class="flex flex-col gap-4 pl-4 md:pl-8 border-l border-outline-variant">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Nectar App</h2>
+<p class="font-body-md text-body-md text-secondary">A mindful habit-tracking application designed with organic, frictionless interactions.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">UI/UX</span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Product</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md uppercase tracking-widest text-tertiary hover:text-tertiary-container transition-colors duration-500 w-fit" href="#">
+                        View details <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project 3 -->
+<article class="group relative flex flex-col gap-6 mt-16 md:mt-0">
+<div class="w-full aspect-[4/5] rounded-t-full rounded-b-3xl overflow-hidden bg-surface-container shadow-[0px_30px_50px_rgba(45,58,49,0.05)] transition-transform duration-700 ease-in-out group-hover:scale-[1.02]">
+<img alt="Abstract painted texture" class="w-full h-full object-cover object-center opacity-90 transition-opacity duration-700 group-hover:opacity-100" data-alt="A macro shot of thick, textured brushstrokes in muted earthy tones like sage, soft brown, and alabaster. The physical texture of the paint emphasizes the tactile, artisanal quality of the design system. The lighting highlights the ridges and depth of the paint, creating a warm, organic, and grounded visual." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYXCjBBsE6_cL4RS-lRc0E_yG-KrwFvYxVVi2sngfwN3Ts7qs1-IA8mF0WUS335Mm-v0Ud2MkzWMsUVt6pOrFHLVkFiB4bYZScNIpk4CuIgpgx8WjzL_g9lK-cHGegUOJbQEfhz0lqUu2HKWbl6_vr1HU0srFuflbky9BQtfmFSJiRWjkpfDe78GPeR1tEOsibG3C-f1aMxGp7sMN6hKSFN9Q7ZF09laYrwclmFMzznPa92EQfefjsWn8HAtdRFzB_lo48-bKLKKse"/>
+</div>
+<div class="flex flex-col gap-4 pl-4 md:pl-8 border-l border-outline-variant">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Lumina Journal</h2>
+<p class="font-body-md text-body-md text-secondary">Editorial layout and typography system for an independent arts and culture publication.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Editorial</span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Typography</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md uppercase tracking-widest text-tertiary hover:text-tertiary-container transition-colors duration-500 w-fit" href="#">
+                        View details <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Project 4 (Staggered) -->
+<article class="group relative flex flex-col gap-6 mt-16 md:mt-0 md:translate-y-stagger-offset">
+<div class="w-full aspect-[4/5] rounded-t-full rounded-b-3xl overflow-hidden bg-surface-container shadow-[0px_30px_50px_rgba(45,58,49,0.05)] transition-transform duration-700 ease-in-out group-hover:scale-[1.02]">
+<img alt="Abstract geometric blocks" class="w-full h-full object-cover object-center opacity-90 transition-opacity duration-700 group-hover:opacity-100" data-alt="A minimalist composition of soft, rounded geometric blocks casting subtle, ambient shadows against a warm white background. The blocks are colored in muted sage and soft clay, reflecting the organic, architectural theme. The lighting is diffused, giving the scene a serene, physical presence akin to a high-end gallery exhibit." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAez2Ld7OhFhcH5drwQ35K7agdAx99zfbc72CK1OtXBZiLzMkEFRZ9oLq6I0qRMgqZ0thM9BqozIquaGFJjSlrpK6Z4ydGilBpbKPXSB9DByS-YY6Iee8JCBeRPf0nITjgSmrNy7wfCb8KfkPJRlPo6ywpIBd2dDYHW1N-oFVXLRMvcqWVpQGQ333MBoRDEh1hb_UDQSzQpYRpetQdiqifEYtJQu9-HT35gvGxAVx5wzlJhhA6iKMeoHMh25td9s_FhHzs-F5WujDca"/>
+</div>
+<div class="flex flex-col gap-4 pl-4 md:pl-8 border-l border-outline-variant">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Vessel Platform</h2>
+<p class="font-body-md text-body-md text-secondary">E-commerce experience for artisanal ceramics, focusing on product storytelling.</p>
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">E-Commerce</span>
+<span class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant bg-surface-variant px-3 py-1 rounded-full">Web Design</span>
+</div>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md uppercase tracking-widest text-tertiary hover:text-tertiary-container transition-colors duration-500 w-fit" href="#">
+                        View details <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stagger-offset bg-background border-t border-outline-variant w-full max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-6 mt-16 md:mt-32">
+<div class="font-display-md text-headline-lg text-primary opacity-80 hover:opacity-100 transition-opacity duration-500">Bubu</div>
+<div class="font-body-md text-body-md text-secondary">© 2024 Bubu. Crafted with intention.</div>
+<ul class="flex gap-6">
+<li><a class="font-body-md text-body-md text-secondary hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100 transition-opacity duration-500" href="#">Journal</a></li>
+<li><a class="font-body-md text-body-md text-secondary hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100 transition-opacity duration-500" href="#">Archive</a></li>
+<li><a class="font-body-md text-body-md text-secondary hover:text-tertiary transition-colors duration-500 opacity-80 hover:opacity-100 transition-opacity duration-500" href="#">Privacy</a></li>
+</ul>
+</footer>
+</body></html>
